@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLIMAX COACHES ONLINE BOOKING</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>🚌 CLIMAX COACHES ONLINE BOOKING</h1>
+            </div>
+            <nav class="nav">
+                <!--<a href="#home">Home</a>-->
+                <a href="#about">About</a>
+                <a href="#routes">Routes</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h2>Your Journey, Our Priority</h2>
+            <p>Book affordable and comfortable bus tickets for your next adventure</p>
+            
+            <!-- Search Form -->
+             <!--
+            <div class="search-form">
+                <div class="form-group">
+                    <label for="from">From</label>
+                    <input type="text" id="from" placeholder="Departure city" required>
+                </div>
+                <div class="form-group">
+                    <label for="to">To</label>
+                    <input type="text" id="to" placeholder="Destination city" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="passengers">Passengers</label>
+                    <select id="passengers" required>
+                        <option value="1">1 Passenger</option>
+                        <option value="2">2 Passengers</option>
+                        <option value="3">3 Passengers</option>
+                        <option value="4">4 Passengers</option>
+                        <option value="5">5+ Passengers</option>
+                    </select>
+                </div>
+                <button class="search-btn" onclick="searchBuses()">Search Buses</button>
+            </div>
+        -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h3>About CLIMAX COACHES</h3>
+            <div class="about-content">
+                <p>Welcome to CLIMAX COACHES, your trusted partner for comfortable and reliable bus travel across Kenya. We are dedicated to providing exceptional service with a focus on passenger safety, comfort, and punctuality.</p>
+                <div class="about-info">
+                    <div class="info-card">
+                        <h4>📍 Location</h4>
+                        <p>Located at Parklands, Nairobi</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎯 Our Mission</h4>
+                        <p>To revolutionize bus travel in Kenya by offering affordable, safe, and comfortable transportation solutions to every traveler.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>⭐ Our Promise</h4>
+                        <p>Professional drivers, well-maintained fleet, and customer-centric service that goes beyond expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <h3>Why Choose BusHub?</h3>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h4>Affordable Prices</h4>
+                    <p>Best fares in the market with no hidden charges</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h4>Safe & Secure</h4>
+                    <p>Verified bus operators with excellent safety records</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h4>On-Time Guarantee</h4>
+                    <p>Punctual services with real-time tracking</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h4>Easy Payment</h4>
+                    <p>Multiple payment options for your convenience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Routes -->
+    <section id="routes" class="featured-routes">
+        <div class="container">
+            <h3>Popular Routes</h3>
+            <div class="routes-grid">
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Kitale</h4>
+                        <span class="duration">5 hours</span>
+                    </div>
+                    <p class="departure">Departs: 06:00 AM - 08:00 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">32 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Kitale')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Busia</h4>
+                        <span class="duration">8 hours</span>
+                    </div>
+                    <p class="departure">Departs: 05:30 AM - 07:30 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">30 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Busia')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Webuye</h4>
+                        <span class="duration">7 hours</span>
+                    </div>
+                    <p class="departure">Departs: 06:30 AM - 08:30 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">28 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Webuye')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Eldoret</h4>
+                        <span class="duration">5.5 hours</span>
+                    </div>
+                    <p class="departure">Departs: 07:00 AM - 09:30 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">36 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Eldoret')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Kisumu</h4>
+                        <span class="duration">7.5 hours</span>
+                    </div>
+                    <p class="departure">Departs: 05:45 AM - 09:15 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">35 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Kisumu')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Kakamega</h4>
+                        <span class="duration">8 hours</span>
+                    </div>
+                    <p class="departure">Departs: 06:15 AM - 10:15 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">33 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Kakamega')">Book Now</button>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-header">
+                        <h4>Nairobi → Kapsabet</h4>
+                        <span class="duration">6.5 hours</span>
+                    </div>
+                    <p class="departure">Departs: 07:30 AM - 10:00 PM</p>
+                    <div class="route-info">
+                        <span class="price">From KES 1400</span>
+                        <span class="seats">30 seats available</span>
+                    </div>
+                    <button class="book-btn" onclick="bookRoute('Nairobi', 'Kapsabet')">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bus Fleet -->
+    <section class="bus-fleet">
+        <div class="container">
+            <h3>Our Fleet</h3>
+            <div class="fleet-grid">
+                <div class="bus-card">
+                    <div class="bus-image">🚌</div>
+                    <h4>Comfort Plus</h4>
+                    <ul class="amenities">
+                        <li>✓ Reclining seats</li>
+                        <li>✓ WiFi on board</li>
+                        <li>✓ Air conditioning</li>
+                        <li>✓ Onboard meals</li>
+                    </ul>
+                    <p class="capacity">Capacity: 64 seats</p>
+                </div>
+
+                <div class="bus-card">
+                    <div class="bus-image">🚌</div>
+                    <h4>Economy Smart</h4>
+                    <ul class="amenities">
+                        <li>✓ Comfortable seats</li>
+                        <li>✓ USB charging</li>
+                        <li>✓ Air conditioning</li>
+                        <li>✓ Lavatory on board</li>
+                    </ul>
+                    <p class="capacity">Capacity: 64 seats</p>
+                </div>
+
+                <div class="bus-card">
+                    <div class="bus-image">🚌</div>
+                    <h4>Budget Express</h4>
+                    <ul class="amenities">
+                        <li>✓ Standard seats</li>
+                        <li>✓ Air conditioning</li>
+                        <li>✓ Restroom access</li>
+                        <li>✓ Affordable pricing</li>
+                    </ul>
+                    <p class="capacity">Capacity: 64 seats</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!--
+    <section class="testimonials">
+        <div class="container">
+            <h3>What Our Customers Say</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Excellent service! The bus was clean and comfortable. Highly recommend BusHub for your travels."</p>
+                    <p class="customer-name">— Sarah Johnson</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Best prices I've found online. Booking was simple and the driver was very professional."</p>
+                    <p class="customer-name">— Michael Chen</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"On-time arrival guaranteed! I've used BusHub multiple times and they never disappoint."</p>
+                    <p class="customer-name">— Emma Davis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h3>Get In Touch</h3>
+            <p class="contact-note">Book & Reserve Your Seat Now!☎️ </p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h4>Phone / SMS</h4>
+                    <a href="tel:+254754439887">0754439887</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h4>Email</h4>
+                    <a href="mailto:bookings@bushub.com">bookings@bushub.com</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h4>Serving</h4>
+                    <p>Nairobi and regional routes across Western Kenya</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">⏰</div>
+                    <h4>Booking Hours</h4>
+                    <p>Reach us anytime via call or SMS</p>
+                </div>
+            </div>
+            <button class="contact-btn" onclick="contactUs()">Contact Us via WhatsApp</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 CLIMAX COACHES ONLINE BOOKING. Your trusted bus booking platform. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for Booking -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Complete Your Booking</h3>
+            <form id="bookingForm" onsubmit="completeBooking(event)">
+                <input type="hidden" id="modalFrom">
+                <input type="hidden" id="modalTo">
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="seats">Number of Seats</label>
+                    <select id="seats" required>
+                        <option value="1">1 Seat</option>
+                        <option value="2">2 Seats</option>
+                        <option value="3">3 Seats</option>
+                        <option value="4">4 Seats</option>
+                        <option value="5">5 Seats</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="submit-btn">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
